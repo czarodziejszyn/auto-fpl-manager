@@ -1,27 +1,27 @@
 # Auto-FPL Optimal Squad
 
-**Generated on**: 2026-12-04 08:43:15
+**Generated on**: 2026-12-11 07:24:33
 
 ### Expected performance
-- **Total budget used:** 96.3M / 100.0M
-- **Expected points (xP):** 67.13
+- **Total budget used:** 100.0M / 100.0M
+- **Expected points (xP):** 66.94
 
 ### Squad
 
-| name                                |   position |   cost |   expected_points |
-|:------------------------------------|-----------:|-------:|------------------:|
-| David Raya Martín                   |          1 |    6.2 |           3.81506 |
-| Đorđe Petrović                      |          1 |    4.5 |           3.71371 |
-| Jarrad Branthwaite                  |          2 |    5.5 |           5.03898 |
-| Jurriën Timber                      |          2 |    6.5 |           4.53596 |
-| Virgil van Dijk                     |          2 |    6.5 |           4.43706 |
-| Nordi Mukiele                       |          2 |    5.3 |           4.31166 |
-| Jan Paul van Hecke                  |          2 |    5.3 |           4.18972 |
-| Bradley Barcola                     |          3 |    8.1 |           5.21303 |
-| Florian Wirtz                       |          3 |    7.8 |           5.1583  |
-| Cole Palmer                         |          3 |    9.6 |           5.0716  |
-| Pascal Groß                         |          3 |    6.4 |           4.69575 |
-| Elliot Anderson                     |          3 |    6.2 |           4.51327 |
-| Oli McBurnie                        |          4 |    5.6 |           4.30038 |
-| Francisco Evanilson de Lima Barbosa |          4 |    6.7 |           4.22506 |
-| Dominic Calvert-Lewin               |          4 |    6.1 |           3.90646 |
+| name                         |   position |   cost |   expected_points |
+|:-----------------------------|-----------:|-------:|------------------:|
+| David Raya Martín            |          1 |    6.2 |           4.36112 |
+| Jordan Pickford              |          1 |    5.5 |           3.44525 |
+| Virgil van Dijk              |          2 |    6.5 |           4.96508 |
+| Daniel Muñoz Mejía           |          2 |    5.2 |           4.52637 |
+| Gabriel dos Santos Magalhães |          2 |    8.2 |           4.40828 |
+| Nordi Mukiele                |          2 |    5.3 |           4.39052 |
+| Lewis Hall                   |          2 |    5.2 |           4.01408 |
+| Bradley Barcola              |          3 |    8.1 |           5.13891 |
+| Mikkel Damsgaard             |          3 |    5.2 |           4.88365 |
+| Kobbie Mainoo                |          3 |    5.5 |           4.70929 |
+| Harvey Barnes                |          3 |    6.4 |           4.58592 |
+| Adam Wharton                 |          3 |    5.3 |           4.0629  |
+| Erling Haaland               |          4 |   15.8 |           5.67078 |
+| Dominic Calvert-Lewin        |          4 |    6.3 |           3.89543 |
+| Rodrigo Muniz Carvalho       |          4 |    5.3 |           3.87972 |
