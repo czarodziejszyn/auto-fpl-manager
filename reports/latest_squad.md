@@ -1,27 +1,27 @@
 # Auto-FPL Optimal Squad
 
-**Generated on**: 2026-12-17 19:29:24
+**Generated on**: 2026-12-24 20:23:52
 
 ### Expected performance
-- **Total budget used:** 99.3M / 100.0M
-- **Expected points (xP):** 66.74
+- **Total budget used:** 99.80000000000001M / 100.0M
+- **Expected points (xP):** 69.23
 
 ### Squad
 
-| name                                                 |   position |   cost |   expected_points |
-|:-----------------------------------------------------|-----------:|-------:|------------------:|
-| David Raya Martín                                    |          1 |    6.2 |           3.77124 |
-| Jordan Pickford                                      |          1 |    5.5 |           3.72895 |
-| Virgil van Dijk                                      |          2 |    6.5 |           4.78905 |
-| James Hill                                           |          2 |    5.9 |           4.37422 |
-| Tarik Muharemović                                    |          2 |    5.4 |           4.22809 |
-| António João Pereira de Albuquerque Tavares da Silva |          2 |    5.2 |           4.14285 |
-| Nordi Mukiele                                        |          2 |    5.3 |           4.10027 |
-| Bruno Borges Fernandes                               |          3 |   11.7 |           5.59876 |
-| Bruno Guimarães Rodriguez Moura                      |          3 |    6.7 |           4.85424 |
-| Bradley Barcola                                      |          3 |    8   |           4.84647 |
-| Pascal Groß                                          |          3 |    6.3 |           4.71173 |
-| Adam Wharton                                         |          3 |    5.3 |           4.34097 |
-| Alexander Isak                                       |          4 |    9.3 |           4.88829 |
-| Rodrigo Muniz Carvalho                               |          4 |    5.3 |           4.32396 |
-| Francisco Evanilson de Lima Barbosa                  |          4 |    6.7 |           4.0389  |
+| name                            |   position |   cost |   expected_points |
+|:--------------------------------|-----------:|-------:|------------------:|
+| Zion Suzuki                     |          1 |    5.1 |           4.27966 |
+| Senne Lammens                   |          1 |    4.7 |           3.52771 |
+| Gabriel dos Santos Magalhães    |          2 |    8.3 |           4.83278 |
+| James Hill                      |          2 |    6   |           4.04378 |
+| Ronald Araujo                   |          2 |    5.5 |           4.02016 |
+| Adrien Truffert                 |          2 |    5.4 |           3.73785 |
+| Lewis Hall                      |          2 |    5.2 |           3.61812 |
+| Bruno Borges Fernandes          |          3 |   11.7 |           6.59774 |
+| Bruno Guimarães Rodriguez Moura |          3 |    6.7 |           5.20812 |
+| Enzo Fernández                  |          3 |    6.8 |           5.05736 |
+| Victor Munoz                    |          3 |    6.4 |           4.92228 |
+| John McGinn                     |          3 |    5.3 |           4.02235 |
+| Alexander Isak                  |          4 |    9.2 |           5.89789 |
+| Nicolas Jackson                 |          4 |    7   |           4.83197 |
+| Dominic Calvert-Lewin           |          4 |    6.5 |           4.63529 |
